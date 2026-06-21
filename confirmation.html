@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order received — HeavyEquip</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="nav" id="topnav">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Order · Stage · Deliver</small></span></a>
+    <nav class="nav__links"><a href="index.html">Home</a><a href="catalog.html">Catalog</a><a href="dashboard.html">Dashboard</a><a href="admin/index.html">Admin</a></nav>
+    <span class="nav__spacer"></span>
+    <div class="nav__actions"><span class="avatar" style="background:var(--steel-600)">A</span></div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container" style="max-width:680px">
+    <div class="card" style="text-align:center;padding:8px">
+      <div class="card__body" style="padding:42px 32px">
+        <div style="width:74px;height:74px;border-radius:50%;background:var(--green-soft);color:var(--green-500);display:grid;place-items:center;margin:0 auto 22px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" style="width:38px;height:38px"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+        <h1 style="font-size:27px">Order request received</h1>
+        <p class="muted" style="max-width:440px;margin:0 auto 22px">Thanks! We’ve logged your order. Our sales team will confirm the final price and lead time, then move it to <strong>Awaiting Advance</strong>.</p>
+
+        <div style="display:inline-flex;align-items:center;gap:14px;background:var(--bg-soft);border:1px solid var(--line);border-radius:12px;padding:14px 22px;margin-bottom:26px">
+          <div style="text-align:left"><div class="small muted">Order ID</div><div class="cell-id" style="font-size:18px">#HM-2058</div></div>
+          <div style="width:1px;height:32px;background:var(--line-strong)"></div>
+          <div style="text-align:left"><div class="small muted">Status</div><span class="badge badge-gray">Pending Review</span></div>
+        </div>
+
+        <div class="card" style="text-align:left;margin-bottom:24px">
+          <div class="card__body" style="padding:18px 22px">
+            <div class="kv"><span>Machine</span><strong>CK6150 CNC Lathe × 1</strong></div>
+            <div class="kv"><span>Estimated total</span><strong>৳50,00,000</strong></div>
+            <div class="kv"><span>Delivery</span><strong>Tongi Industrial Area, Gazipur</strong></div>
+            <div class="kv"><span>Placed on</span><strong>21 June 2026</strong></div>
+          </div>
+        </div>
+
+        <h3 style="font-size:16px;margin-bottom:14px">What happens next</h3>
+        <div style="text-align:left;display:flex;flex-direction:column;gap:12px;margin-bottom:28px">
+          <div class="alert alert-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg><span><strong>1. Review</strong> — Admin confirms final price &amp; lead time (usually within 1 business day).</span></div>
+          <div class="alert alert-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg><span><strong>2. Pay advance</strong> — You’ll be notified to pay the 20% booking advance and production begins.</span></div>
+          <div class="alert alert-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg><span><strong>3. Track</strong> — Follow milestones and delivery in your dashboard.</span></div>
+        </div>
+
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a href="dashboard.html" class="btn btn-primary btn-lg">Go to dashboard</a>
+          <a href="catalog.html" class="btn btn-outline btn-lg">Continue browsing</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer__bottom" style="border:none;padding-top:0"><span>© 2026 HeavyEquip. Mockup prepared by Innovative Skills LTD.</span></div></div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

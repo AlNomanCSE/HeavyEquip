@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment Verification — HeavyEquip Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+<div class="admin-shell">
+  <aside class="side">
+    <a href="../index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Admin panel</small></span></a>
+    <div class="side__label">Overview</div>
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Dashboard</a>
+    <div class="side__label">Manage</div>
+    <a href="products.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7 12 3 4 7v10l8 4 8-4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>Products</a>
+    <a href="order-review.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Order review</a>
+    <a href="payment-verification.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Payment verification <span class="badge badge-red" style="margin-left:auto">3</span></a>
+    <a href="order-status.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg>Order status</a>
+    <div class="side__label">Insights</div>
+    <a href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>Reports</a>
+    <div class="side__foot">
+      <a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>Back to website</a>
+      <div class="side__user"><span class="avatar">S</span><div><strong>Sales Admin</strong><span>Super Admin</span></div></div>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-mobilebar"><a href="../index.html" class="brand" style="color:#fff"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12"/></svg></span>HeavyEquip Admin</a></div>
+    <div class="admin-top"><h1>Payment verification</h1><span class="nav__spacer"></span><span class="bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><i></i></span><span class="avatar">S</span></div>
+
+    <div class="admin-content">
+      <p class="muted" style="margin-top:0">Review buyer-submitted payments, check the reference, and verify or reject each one.</p>
+
+      <div class="panel-grid">
+        <!-- pending list -->
+        <div>
+          <div class="card" style="margin-bottom:24px">
+            <div class="card__head"><h3>Pending submissions</h3><span class="badge badge-red">3 awaiting</span></div>
+            <div class="table-wrap">
+              <table class="data">
+                <thead><tr><th>Order</th><th>Buyer</th><th>Stage</th><th>Method</th><th>Amount</th><th>Reference</th><th></th></tr></thead>
+                <tbody>
+                  <tr style="background:#fafcff"><td class="cell-id">#HM-2041</td><td>Acme Industries</td><td>Milestone 1</td><td><span style="color:#e2136e;font-weight:700">bKash</span></td><td class="cell-strong">৳72,50,000</td><td class="cell-id">8GH4K2L9PQ</td><td><a href="#review" class="btn btn-primary btn-sm">Review</a></td></tr>
+                  <tr><td class="cell-id">#HM-2039</td><td>Acme Industries</td><td>Advance</td><td><span style="color:#ec1c24;font-weight:700">Nagad</span></td><td class="cell-strong">৳10,00,000</td><td class="cell-id">NGD55410023</td><td><a href="#review" class="btn btn-outline btn-sm">Review</a></td></tr>
+                  <tr><td class="cell-id">#HM-2030</td><td>Bengal Steel</td><td>Final balance</td><td><span style="color:#1d4e89;font-weight:700">Bank</span></td><td class="cell-strong">৳15,80,000</td><td class="cell-id">DBBL-994120</td><td><a href="#review" class="btn btn-outline btn-sm">Review</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head"><h3>Recently verified</h3></div>
+            <div class="table-wrap">
+              <table class="data">
+                <thead><tr><th>Order</th><th>Stage</th><th>Amount</th><th>Verified by</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td class="cell-id">#HM-2039</td><td>—</td><td>৳10,00,000</td><td>S. Admin</td><td><span class="badge badge-green">Verified</span></td></tr>
+                  <tr><td class="cell-id">#HM-2018</td><td>Milestone 1</td><td>৳22,00,000</td><td>S. Admin</td><td><span class="badge badge-green">Verified</span></td></tr>
+                  <tr><td class="cell-id">#HM-2009</td><td>Advance</td><td>৳8,40,000</td><td>S. Admin</td><td><span class="badge badge-red">Rejected</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- review panel -->
+        <aside id="review">
+          <div class="card">
+            <div class="card__head"><h3>Verify payment</h3><span class="badge badge-amber">Pending</span></div>
+            <form class="card__body" data-demo>
+              <div class="kv"><span>Order</span><strong class="cell-id">#HM-2041</strong></div>
+              <div class="kv"><span>Buyer</span><strong>Acme Industries</strong></div>
+              <div class="kv"><span>Stage</span><strong>Milestone 1 (50%)</strong></div>
+              <div class="kv"><span>Method</span><strong style="color:#e2136e">bKash</strong></div>
+              <div class="kv"><span>Transaction ID</span><strong class="cell-id">8GH4K2L9PQ</strong></div>
+              <div class="kv"><span>Amount claimed</span><strong>৳72,50,000</strong></div>
+              <div class="kv"><span>Submitted</span><strong>21 Jun, 3:42 PM</strong></div>
+
+              <div style="margin:16px 0">
+                <label style="display:block;font-size:13.5px;font-weight:600;color:var(--ink-700);margin-bottom:6px">Submitted receipt</label>
+                <div class="product-card__media media-slate" style="aspect-ratio:16/9;border-radius:9px"><svg viewBox="0 0 24 24" fill="none" stroke="#36475a" stroke-width="1.2" style="width:40%"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div>
+              </div>
+
+              <div class="field"><label>Verifier note (optional)</label><textarea placeholder="e.g. Matched against bKash merchant statement"></textarea></div>
+              <button class="btn btn-success btn-block" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:18px;height:18px"><path d="M20 6L9 17l-5-5"/></svg> Verify &amp; mark paid</button>
+              <button class="btn btn-danger btn-block" type="button" style="margin-top:8px">Reject payment</button>
+              <div class="alert alert-green" data-demo-msg style="display:none;margin-top:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><span>Verified — order advances &amp; buyer notified (demo).</span></div>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

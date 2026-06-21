@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment submitted — HeavyEquip</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="nav" id="topnav">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Order · Stage · Deliver</small></span></a>
+    <nav class="nav__links"><a href="index.html">Home</a><a href="catalog.html">Catalog</a><a href="dashboard.html">Dashboard</a><a href="admin/index.html">Admin</a></nav>
+    <span class="nav__spacer"></span>
+    <div class="nav__actions"><span class="avatar" style="background:var(--steel-600)">A</span></div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container" style="max-width:640px">
+    <div class="card" style="text-align:center">
+      <div class="card__body" style="padding:42px 32px">
+        <div style="width:74px;height:74px;border-radius:50%;background:var(--amber-soft);color:var(--amber-600);display:grid;place-items:center;margin:0 auto 22px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:36px;height:36px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </div>
+        <span class="badge badge-amber" style="margin-bottom:14px">Pending verification</span>
+        <h1 style="font-size:26px">Payment submitted</h1>
+        <p class="muted" style="max-width:430px;margin:0 auto 24px">We’ve received your milestone payment details for <strong>Order #HM-2041</strong>. Our team will verify the transaction and update your order — usually within a few hours.</p>
+
+        <div class="card" style="text-align:left;margin-bottom:24px">
+          <div class="card__body" style="padding:18px 22px">
+            <div class="kv"><span>Stage</span><strong>Milestone 1 (50%)</strong></div>
+            <div class="kv"><span>Amount</span><strong>৳72,50,000</strong></div>
+            <div class="kv"><span>Method</span><strong>bKash</strong></div>
+            <div class="kv"><span>Transaction ID</span><strong class="cell-id">8GH4K2L9PQ</strong></div>
+            <div class="kv"><span>Submitted</span><strong>21 June 2026, 3:42 PM</strong></div>
+            <div class="kv"><span>Status</span><span class="badge badge-amber">Pending verification</span></div>
+          </div>
+        </div>
+
+        <!-- mini status flow -->
+        <div class="timeline" style="margin-bottom:26px">
+          <div class="tl-step done"><div class="tl-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg></div><strong>Submitted</strong><span>Done</span></div>
+          <div class="tl-step active"><div class="tl-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/></svg></div><strong>Under review</strong><span>Now</span></div>
+          <div class="tl-step"><div class="tl-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div><strong>Verified</strong><span>Pending</span></div>
+        </div>
+
+        <div class="alert alert-green" style="text-align:left;margin-bottom:24px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+          <span>We’ll notify you by email &amp; SMS once it’s verified. Your order then advances to the next stage automatically.</span>
+        </div>
+
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a href="order-detail.html" class="btn btn-primary btn-lg">View order tracking</a>
+          <a href="dashboard.html" class="btn btn-outline btn-lg">Back to dashboard</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer__bottom" style="border:none;padding-top:0"><span>© 2026 HeavyEquip. Mockup prepared by Innovative Skills LTD.</span></div></div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

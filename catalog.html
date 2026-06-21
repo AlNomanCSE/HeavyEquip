@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalog — HeavyEquip</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="nav" id="topnav">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Order · Stage · Deliver</small></span></a>
+    <nav class="nav__links">
+      <a href="index.html">Home</a><a href="catalog.html">Catalog</a><a href="index.html#how">How it works</a><a href="dashboard.html">Dashboard</a><a href="admin/index.html">Admin</a>
+    </nav>
+    <span class="nav__spacer"></span>
+    <div class="nav__actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Log in</a>
+      <a href="register.html" class="btn btn-primary btn-sm">Get started</a>
+      <button class="nav__toggle" data-nav-toggle aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-band">
+  <div class="container">
+    <div class="crumb" style="color:#9fb2c8"><a href="index.html" style="color:#9fb2c8">Home</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg> Catalog</div>
+    <h1>Machinery catalog</h1>
+    <p>Browse high-value machinery by category, brand and budget. Every listing shows its estimated lead time and staged payment split.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="catalog">
+
+      <!-- FILTERS -->
+      <aside class="filters">
+        <h4>Category</h4>
+        <label class="filter-opt"><input type="checkbox" checked> Generators <span class="muted" style="margin-left:auto">34</span></label>
+        <label class="filter-opt"><input type="checkbox" checked> Construction <span class="muted" style="margin-left:auto">58</span></label>
+        <label class="filter-opt"><input type="checkbox" checked> CNC Machines <span class="muted" style="margin-left:auto">27</span></label>
+        <label class="filter-opt"><input type="checkbox" checked> Industrial Pumps <span class="muted" style="margin-left:auto">41</span></label>
+
+        <h4>Brand</h4>
+        <label class="filter-opt"><input type="checkbox"> Caterpillar</label>
+        <label class="filter-opt"><input type="checkbox"> Cummins</label>
+        <label class="filter-opt"><input type="checkbox"> Komatsu</label>
+        <label class="filter-opt"><input type="checkbox"> Grundfos</label>
+        <label class="filter-opt"><input type="checkbox"> Haas</label>
+
+        <h4>Price range (BDT)</h4>
+        <div class="range-row">
+          <input type="text" placeholder="Min" value="10,00,000">
+          <input type="text" placeholder="Max" value="2,00,00,000">
+        </div>
+
+        <h4>Lead time</h4>
+        <label class="filter-opt"><input type="radio" name="lt"> Under 6 weeks</label>
+        <label class="filter-opt"><input type="radio" name="lt" checked> 6–12 weeks</label>
+        <label class="filter-opt"><input type="radio" name="lt"> 12+ weeks</label>
+
+        <button class="btn btn-dark btn-block" style="margin-top:20px">Apply filters</button>
+        <button class="btn btn-ghost btn-block btn-sm" style="margin-top:8px">Clear all</button>
+      </aside>
+
+      <!-- RESULTS -->
+      <div>
+        <div class="toolbar">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
+            <input type="search" placeholder="Search machinery by name or model…">
+          </div>
+          <div style="display:flex;align-items:center;gap:12px">
+            <span class="muted small">160 results</span>
+            <select style="width:auto"><option>Sort: Relevance</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Shortest lead time</option></select>
+          </div>
+        </div>
+
+        <div class="product-grid">
+
+          <a href="product.html" class="product-card">
+            <div class="product-card__media media-amber"><span class="product-card__badge">★ Featured</span><svg viewBox="0 0 24 24" fill="none" stroke="#9a6a08" stroke-width="1.3"><path d="M3 19h18M5 19v-6l9-3 2 4h3v5"/><circle cx="8" cy="19" r="2.2"/><circle cx="17" cy="19" r="2.2"/><path d="M5 13l-2-4 6-2"/></svg></div>
+            <div class="product-card__body"><span class="product-card__cat">Construction</span><h3>320D Hydraulic Excavator</h3><p class="product-card__spec">21-ton · 121 kW · 1.2 m³ bucket</p><div class="product-card__meta"><div class="product-card__price"><span>From</span><strong>৳1,45,00,000</strong></div><div class="product-card__lead">Lead time<strong>10–12 wks</strong></div></div></div>
+          </a>
+
+          <a href="product.html" class="product-card">
+            <div class="product-card__media media-steel"><svg viewBox="0 0 24 24" fill="none" stroke="#1d4e89" stroke-width="1.3"><rect x="3" y="7" width="18" height="11" rx="2"/><path d="M7 7V4h10v3M12 11v3M9 18v2M15 18v2"/></svg></div>
+            <div class="product-card__body"><span class="product-card__cat">CNC Machines</span><h3>CK6150 CNC Lathe</h3><p class="product-card__spec">500 mm swing · Fanuc · 7.5 kW</p><div class="product-card__meta"><div class="product-card__price"><span>From</span><strong>৳50,00,000</strong></div><div class="product-card__lead">Lead time<strong>8–10 wks</strong></div></div></div>
+          </a>
+
+          <a href="product.html" class="product-card">
+            <div class="product-card__media media-slate"><span class="product-card__badge">Price on request</span><svg viewBox="0 0 24 24" fill="none" stroke="#36475a" stroke-width="1.3"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M5 12h5l1-2 2 4 1-2h4"/></svg></div>
+            <div class="product-card__body"><span class="product-card__cat">Generators</span><h3>500 kVA Diesel Generator</h3><p class="product-card__spec">Cummins · Soundproof · ATS ready</p><div class="product-card__meta"><div class="product-card__price"><span>&nbsp;</span><strong style="font-size:16px">On request</strong></div><div class="product-card__lead">Lead time<strong>6–8 wks</strong></div></div></div>
+          </a>
+
+          <a href="product.html" class="product-card">
+            <div class="product-card__media media-green"><svg viewBox="0 0 24 24" fill="none" stroke="#156c3c" stroke-width="1.3"><circle cx="12" cy="12" r="4"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l3 3M15 15l3 3"/></svg></div>
+            <div class="product-card__body"><span class="product-card__cat">Industrial Pumps</span><h3>CR 95 Vertical Pump</h3><p class="product-card__spec">95 m³/h · 30 kW · Stainless steel</p><div class="product-card__meta"><div class="product-card__price"><span>From</span><strong>৳18,50,000</strong></div><div class="product-card__lead">Lead time<strong>4–6 wks</strong></div></div></div>
+          </a>
+
+          <a href="product.html" class="product-card">
+            <div class="product-card__media media-dark"><svg viewBox="0 0 24 24" fill="none" stroke="#36475a" stroke-width="1.3"><path d="M3 19h18M6 19v-7l7-2 3 4h3v5"/><circle cx="9" cy="19" r="2.2"/><circle cx="17" cy="19" r="2.2"/></svg></div>
+            <div class="product-card__body"><span class="product-card__cat">Construction</span><h3>PC210 Wheel Loader</h3><p class="product-card__spec">2.1 m³ bucket · 123 kW · 4WD</p><div class="product-card__meta"><div class="product-card__price"><span>From</span><strong>৳98,00,000</strong></div><div class="product-card__lead">Lead time<strong>9–11 wks</strong></div></div></div>
+          </a>
+
+          <a href="product.html" class="product-card">
+            <div class="product-card__media media-steel"><svg viewBox="0 0 24 24" fill="none" stroke="#1d4e89" stroke-width="1.3"><rect x="3" y="8" width="18" height="10" rx="2"/><path d="M8 8V5h8v3M12 12v2"/></svg></div>
+            <div class="product-card__body"><span class="product-card__cat">CNC Machines</span><h3>VMC 850 Machining Center</h3><p class="product-card__spec">3-axis · 12k RPM · 24-tool ATC</p><div class="product-card__meta"><div class="product-card__price"><span>From</span><strong>৳72,00,000</strong></div><div class="product-card__lead">Lead time<strong>10–14 wks</strong></div></div></div>
+          </a>
+
+          <a href="product.html" class="product-card">
+            <div class="product-card__media media-amber"><svg viewBox="0 0 24 24" fill="none" stroke="#9a6a08" stroke-width="1.3"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M5 12h4l1-3 2 6 1-3h6"/></svg></div>
+            <div class="product-card__body"><span class="product-card__cat">Generators</span><h3>250 kVA Gas Generator</h3><p class="product-card__spec">Natural gas · 0.4 kV · Remote start</p><div class="product-card__meta"><div class="product-card__price"><span>From</span><strong>৳42,00,000</strong></div><div class="product-card__lead">Lead time<strong>5–7 wks</strong></div></div></div>
+          </a>
+
+          <a href="product.html" class="product-card">
+            <div class="product-card__media media-green"><svg viewBox="0 0 24 24" fill="none" stroke="#156c3c" stroke-width="1.3"><circle cx="12" cy="12" r="3"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/><rect x="9" y="18" width="6" height="3"/></svg></div>
+            <div class="product-card__body"><span class="product-card__cat">Industrial Pumps</span><h3>Submersible Slurry Pump</h3><p class="product-card__spec">120 m³/h · 45 kW · Heavy duty</p><div class="product-card__meta"><div class="product-card__price"><span>From</span><strong>৳26,00,000</strong></div><div class="product-card__lead">Lead time<strong>6–8 wks</strong></div></div></div>
+          </a>
+
+          <a href="product.html" class="product-card">
+            <div class="product-card__media media-slate"><span class="product-card__badge">★ Featured</span><svg viewBox="0 0 24 24" fill="none" stroke="#36475a" stroke-width="1.3"><path d="M3 20h18M7 20v-9h10v9M9 11V7h6v4M11 14h2v3h-2z"/></svg></div>
+            <div class="product-card__body"><span class="product-card__cat">Construction</span><h3>25-ton Tower Crane</h3><p class="product-card__spec">60 m jib · 2.5 t tip load · VFD hoist</p><div class="product-card__meta"><div class="product-card__price"><span>From</span><strong>৳1,90,00,000</strong></div><div class="product-card__lead">Lead time<strong>14–16 wks</strong></div></div></div>
+          </a>
+
+        </div>
+
+        <!-- pagination -->
+        <div style="display:flex;justify-content:center;gap:8px;margin-top:36px">
+          <a href="#" class="btn btn-outline btn-sm">← Prev</a>
+          <a href="#" class="btn btn-dark btn-sm">1</a>
+          <a href="#" class="btn btn-outline btn-sm">2</a>
+          <a href="#" class="btn btn-outline btn-sm">3</a>
+          <a href="#" class="btn btn-outline btn-sm">Next →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__bottom" style="border:none;padding-top:0">
+      <span>© 2026 HeavyEquip. Mockup prepared by Innovative Skills LTD.</span>
+      <span><a href="index.html" style="color:#93a6bd">Home</a> · <a href="dashboard.html" style="color:#93a6bd">Dashboard</a> · <a href="admin/index.html" style="color:#93a6bd">Admin</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

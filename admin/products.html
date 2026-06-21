@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Management — HeavyEquip Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+<div class="admin-shell">
+  <aside class="side">
+    <a href="../index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Admin panel</small></span></a>
+    <div class="side__label">Overview</div>
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Dashboard</a>
+    <div class="side__label">Manage</div>
+    <a href="products.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7 12 3 4 7v10l8 4 8-4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>Products</a>
+    <a href="order-review.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Order review</a>
+    <a href="payment-verification.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Payment verification <span class="badge badge-red" style="margin-left:auto">3</span></a>
+    <a href="order-status.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg>Order status</a>
+    <div class="side__label">Insights</div>
+    <a href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>Reports</a>
+    <div class="side__foot">
+      <a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>Back to website</a>
+      <div class="side__user"><span class="avatar">S</span><div><strong>Sales Admin</strong><span>Super Admin</span></div></div>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-mobilebar"><a href="../index.html" class="brand" style="color:#fff"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12"/></svg></span>HeavyEquip Admin</a></div>
+    <div class="admin-top"><h1>Product management</h1><span class="nav__spacer"></span><span class="bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><i></i></span><span class="avatar">S</span></div>
+
+    <div class="admin-content">
+      <div class="panel-grid">
+        <!-- list -->
+        <div>
+          <div class="card">
+            <div class="card__head"><h3>Machinery listings</h3>
+              <div class="search-box" style="max-width:240px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><input type="search" placeholder="Search…"></div>
+            </div>
+            <div class="table-wrap">
+              <table class="data">
+                <thead><tr><th>Machine</th><th>Category</th><th>Base price</th><th>Lead time</th><th>Split</th><th>Status</th><th></th></tr></thead>
+                <tbody>
+                  <tr><td class="cell-strong">320D Excavator</td><td>Construction</td><td>৳1,45,00,000</td><td>10–12 wk</td><td>20/50/30</td><td><span class="badge badge-green">Active</span></td><td><a href="#" class="btn btn-outline btn-sm">Edit</a></td></tr>
+                  <tr><td class="cell-strong">CK6150 CNC Lathe</td><td>CNC Machines</td><td>৳50,00,000</td><td>8–10 wk</td><td>20/50/30</td><td><span class="badge badge-green">Active</span></td><td><a href="#" class="btn btn-outline btn-sm">Edit</a></td></tr>
+                  <tr><td class="cell-strong">500 kVA Generator</td><td>Generators</td><td>On request</td><td>6–8 wk</td><td>30/40/30</td><td><span class="badge badge-green">Active</span></td><td><a href="#" class="btn btn-outline btn-sm">Edit</a></td></tr>
+                  <tr><td class="cell-strong">CR 95 Vertical Pump</td><td>Industrial Pumps</td><td>৳18,50,000</td><td>4–6 wk</td><td>25/45/30</td><td><span class="badge badge-green">Active</span></td><td><a href="#" class="btn btn-outline btn-sm">Edit</a></td></tr>
+                  <tr><td class="cell-strong">25-ton Tower Crane</td><td>Construction</td><td>৳1,90,00,000</td><td>14–16 wk</td><td>15/55/30</td><td><span class="badge badge-gray">Inactive</span></td><td><a href="#" class="btn btn-outline btn-sm">Edit</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- create/edit -->
+        <aside>
+          <div class="card">
+            <div class="card__head"><h3>Add / edit machine</h3></div>
+            <form class="card__body" data-demo>
+              <div class="field"><label>Machine name</label><input type="text" placeholder="e.g. CK6150 CNC Lathe"></div>
+              <div class="field-row">
+                <div class="field"><label>Category</label><select><option>Construction</option><option selected>CNC Machines</option><option>Generators</option><option>Industrial Pumps</option></select></div>
+                <div class="field"><label>Brand</label><input type="text" placeholder="e.g. Haas"></div>
+              </div>
+              <div class="field-row">
+                <div class="field"><label>Base price (BDT)</label><input type="text" placeholder="50,00,000"></div>
+                <div class="field"><label>Lead time</label><input type="text" placeholder="8–10 weeks"></div>
+              </div>
+              <div class="field"><label>Short spec</label><input type="text" placeholder="500 mm swing · Fanuc · 7.5 kW"></div>
+
+              <label style="display:block;font-size:13.5px;font-weight:600;color:var(--ink-700);margin:6px 0 8px">Default payment split (%)</label>
+              <div class="field-row" style="grid-template-columns:1fr 1fr 1fr">
+                <div class="field" style="margin-bottom:8px"><input type="number" value="20"><div class="hint">Advance</div></div>
+                <div class="field" style="margin-bottom:8px"><input type="number" value="50"><div class="hint">Milestone</div></div>
+                <div class="field" style="margin-bottom:8px"><input type="number" value="30"><div class="hint">Final</div></div>
+              </div>
+              <div class="alert alert-info" style="margin:6px 0 16px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg><span>Splits must total 100%. Can be overridden per order at review.</span></div>
+
+              <div class="field"><label>Images</label>
+                <div style="border:1.5px dashed var(--line-strong);border-radius:10px;padding:18px;text-align:center;color:var(--ink-400)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:26px;height:26px;margin-bottom:4px"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg><div class="small">Upload product photos</div></div>
+              </div>
+              <button class="btn btn-primary btn-block" type="submit">Save machine</button>
+              <div class="alert alert-green" data-demo-msg style="display:none;margin-top:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><span>Machine saved (demo).</span></div>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

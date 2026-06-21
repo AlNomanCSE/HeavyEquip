@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard — HeavyEquip</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+<div class="admin-shell">
+
+  <!-- SIDEBAR -->
+  <aside class="side">
+    <a href="../index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Admin panel</small></span></a>
+    <div class="side__label">Overview</div>
+    <a href="index.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Dashboard</a>
+    <div class="side__label">Manage</div>
+    <a href="products.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7 12 3 4 7v10l8 4 8-4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>Products</a>
+    <a href="order-review.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Order review</a>
+    <a href="payment-verification.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Payment verification <span class="badge badge-red" style="margin-left:auto">3</span></a>
+    <a href="order-status.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg>Order status</a>
+    <div class="side__label">Insights</div>
+    <a href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>Reports</a>
+    <div class="side__foot">
+      <a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>Back to website</a>
+      <div class="side__user"><span class="avatar">S</span><div><strong>Sales Admin</strong><span>Super Admin</span></div></div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="admin-main">
+    <div class="admin-mobilebar"><a href="../index.html" class="brand" style="color:#fff"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12"/></svg></span>HeavyEquip Admin</a></div>
+    <div class="admin-top">
+      <h1>Dashboard</h1><span class="nav__spacer"></span>
+      <span class="bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><i></i></span>
+      <span class="avatar">S</span>
+    </div>
+
+    <div class="admin-content">
+      <p class="muted" style="margin-top:0">Overview of orders, collections and recent activity · 21 June 2026</p>
+
+      <div class="stat-grid" style="margin-bottom:26px">
+        <div class="stat"><div class="stat__top"><div class="stat__icon ic-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div><span class="stat__trend up">▲ 12%</span></div><h3>48</h3><p>Total orders</p></div>
+        <div class="stat"><div class="stat__top"><div class="stat__icon ic-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><span class="stat__trend up">▲ 8%</span></div><h3>৳4.2 Cr</h3><p>Collected (paid)</p></div>
+        <div class="stat"><div class="stat__top"><div class="stat__icon ic-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div></div><h3>৳3.1 Cr</h3><p>Outstanding</p></div>
+        <div class="stat"><div class="stat__top"><div class="stat__icon ic-red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div></div><h3>3</h3><p>Payments to verify</p></div>
+      </div>
+
+      <div class="panel-grid">
+        <!-- orders by status + recent -->
+        <div>
+          <div class="card" style="margin-bottom:24px">
+            <div class="card__head"><h3>Orders needing attention</h3><a href="order-review.html" class="btn btn-outline btn-sm">View all</a></div>
+            <div class="table-wrap">
+              <table class="data">
+                <thead><tr><th>Order</th><th>Buyer</th><th>Machine</th><th>Status</th><th>Value</th><th></th></tr></thead>
+                <tbody>
+                  <tr><td class="cell-id">#HM-2058</td><td>Acme Industries</td><td>CK6150 CNC Lathe</td><td><span class="badge badge-gray">Pending Review</span></td><td>—</td><td><a href="order-review.html" class="btn btn-dark btn-sm">Review</a></td></tr>
+                  <tr><td class="cell-id">#HM-2057</td><td>Bengal Steel</td><td>500 kVA Generator</td><td><span class="badge badge-gray">Pending Review</span></td><td>—</td><td><a href="order-review.html" class="btn btn-dark btn-sm">Review</a></td></tr>
+                  <tr><td class="cell-id">#HM-2041</td><td>Acme Industries</td><td>320D Excavator</td><td><span class="badge badge-red">Payment to verify</span></td><td>৳72,50,000</td><td><a href="payment-verification.html" class="btn btn-primary btn-sm">Verify</a></td></tr>
+                  <tr><td class="cell-id">#HM-2025</td><td>Delta Construction</td><td>CR 95 Pump</td><td><span class="badge badge-purple">Ready for Delivery</span></td><td>৳18,50,000</td><td><a href="order-status.html" class="btn btn-dark btn-sm">Update</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head"><h3>Orders by status</h3></div>
+            <div class="card__body">
+              <div style="display:flex;flex-direction:column;gap:14px">
+                <div><div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:5px"><span>Pending Review</span><strong>6</strong></div><div class="progress"><i style="width:12%;background:var(--ink-400)"></i></div></div>
+                <div><div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:5px"><span>Awaiting Advance</span><strong>5</strong></div><div class="progress"><i style="width:10%;background:var(--amber-500)"></i></div></div>
+                <div><div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:5px"><span>In Production / Transit</span><strong>19</strong></div><div class="progress"><i style="width:40%"></i></div></div>
+                <div><div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:5px"><span>Ready for Delivery</span><strong>7</strong></div><div class="progress"><i style="width:15%;background:#6b46c1"></i></div></div>
+                <div><div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:5px"><span>Completed</span><strong>11</strong></div><div class="progress"><i style="width:23%;background:var(--green-500)"></i></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- recent activity -->
+        <aside>
+          <div class="card">
+            <div class="card__head"><h3>Recent activity</h3></div>
+            <div class="card__body" style="padding:8px 22px">
+              <div class="kv"><span>3:42 PM · Payment</span><strong style="font-weight:500;color:var(--ink-700)">#HM-2041 milestone submitted</strong></div>
+              <div class="kv"><span>1:10 PM · New order</span><strong style="font-weight:500;color:var(--ink-700)">#HM-2058 placed by Acme</strong></div>
+              <div class="kv"><span>11:55 AM · Verified</span><strong style="font-weight:500;color:var(--ink-700)">#HM-2039 advance confirmed</strong></div>
+              <div class="kv"><span>10:30 AM · Status</span><strong style="font-weight:500;color:var(--ink-700)">#HM-2025 → Ready for Delivery</strong></div>
+              <div class="kv"><span>Yesterday · Completed</span><strong style="font-weight:500;color:var(--ink-700)">#HM-1998 order closed</strong></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Review — HeavyEquip Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+<div class="admin-shell">
+  <aside class="side">
+    <a href="../index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Admin panel</small></span></a>
+    <div class="side__label">Overview</div>
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Dashboard</a>
+    <div class="side__label">Manage</div>
+    <a href="products.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7 12 3 4 7v10l8 4 8-4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>Products</a>
+    <a href="order-review.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Order review</a>
+    <a href="payment-verification.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Payment verification <span class="badge badge-red" style="margin-left:auto">3</span></a>
+    <a href="order-status.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg>Order status</a>
+    <div class="side__label">Insights</div>
+    <a href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>Reports</a>
+    <div class="side__foot">
+      <a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>Back to website</a>
+      <div class="side__user"><span class="avatar">S</span><div><strong>Sales Admin</strong><span>Super Admin</span></div></div>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-mobilebar"><a href="../index.html" class="brand" style="color:#fff"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12"/></svg></span>HeavyEquip Admin</a></div>
+    <div class="admin-top"><h1>Order review</h1><span class="nav__spacer"></span><span class="bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><i></i></span><span class="avatar">S</span></div>
+
+    <div class="admin-content">
+      <div class="crumb"><a href="index.html">Dashboard</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>Pending review<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg><span style="color:var(--ink-700)">#HM-2058</span></div>
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:22px;flex-wrap:wrap"><h2 style="margin:0">Review order #HM-2058</h2><span class="badge badge-gray">Pending Review</span></div>
+
+      <form data-demo class="panel-grid">
+        <div>
+          <div class="card" style="margin-bottom:24px">
+            <div class="card__head"><h3>1 · Confirm price &amp; lead time</h3></div>
+            <div class="card__body">
+              <div class="field-row">
+                <div class="field"><label>Machine</label><input type="text" value="CK6150 CNC Lathe × 1" readonly style="background:var(--bg-soft)"></div>
+                <div class="field"><label>Quantity</label><input type="number" value="1"></div>
+              </div>
+              <div class="field-row">
+                <div class="field"><label>Confirmed total price (BDT)</label><input type="text" value="50,00,000"></div>
+                <div class="field"><label>Lead time</label><input type="text" value="8–10 weeks"></div>
+              </div>
+              <div class="field"><label>Estimated delivery date</label><input type="text" value="Late August 2026"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head"><h3>2 · Configure payment schedule</h3><span class="badge badge-blue">Total 100%</span></div>
+            <div class="card__body">
+              <div class="sched">
+                <div class="sched-row">
+                  <div class="sched-icon" style="background:var(--blue-soft);color:var(--steel-600)"><b>1</b></div>
+                  <div class="sched-info" style="display:grid;grid-template-columns:1fr 90px;gap:10px;align-items:center">
+                    <input type="text" value="Advance / Booking">
+                    <div style="display:flex;align-items:center;gap:4px"><input type="number" value="20" style="text-align:center"><span class="muted">%</span></div>
+                  </div>
+                  <div class="sched-amt"><strong>৳10,00,000</strong></div>
+                </div>
+                <div class="sched-row">
+                  <div class="sched-icon" style="background:var(--blue-soft);color:var(--steel-600)"><b>2</b></div>
+                  <div class="sched-info" style="display:grid;grid-template-columns:1fr 90px;gap:10px;align-items:center">
+                    <input type="text" value="Milestone — production complete">
+                    <div style="display:flex;align-items:center;gap:4px"><input type="number" value="50" style="text-align:center"><span class="muted">%</span></div>
+                  </div>
+                  <div class="sched-amt"><strong>৳25,00,000</strong></div>
+                </div>
+                <div class="sched-row">
+                  <div class="sched-icon" style="background:var(--blue-soft);color:var(--steel-600)"><b>3</b></div>
+                  <div class="sched-info" style="display:grid;grid-template-columns:1fr 90px;gap:10px;align-items:center">
+                    <input type="text" value="Final balance — on delivery">
+                    <div style="display:flex;align-items:center;gap:4px"><input type="number" value="30" style="text-align:center"><span class="muted">%</span></div>
+                  </div>
+                  <div class="sched-amt"><strong>৳15,00,000</strong></div>
+                </div>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm" style="margin-top:12px">+ Add stage</button>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card" style="margin-bottom:20px">
+            <div class="card__head"><h3>Buyer</h3></div>
+            <div class="card__body small">
+              <div class="kv"><span>Company</span><strong>Acme Industries Ltd</strong></div>
+              <div class="kv"><span>Contact</span><strong>Rahim Uddin</strong></div>
+              <div class="kv"><span>Phone</span><strong>+880 1711-223344</strong></div>
+              <div class="kv"><span>Delivery</span><strong>Gazipur</strong></div>
+              <div class="kv"><span>Placed</span><strong>21 Jun 2026</strong></div>
+            </div>
+          </div>
+          <div class="card" style="margin-bottom:20px">
+            <div class="card__head"><h3>Summary</h3></div>
+            <div class="card__body">
+              <div class="kv"><span>Advance (20%)</span><strong>৳10,00,000</strong></div>
+              <div class="kv"><span>Milestone (50%)</span><strong>৳25,00,000</strong></div>
+              <div class="kv"><span>Final (30%)</span><strong>৳15,00,000</strong></div>
+              <div class="kv total"><span>Total</span><strong>৳50,00,000</strong></div>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-block btn-lg" type="submit">Confirm &amp; move to Awaiting Advance</button>
+          <button class="btn btn-outline btn-block" type="button" style="margin-top:8px">Save draft</button>
+          <button class="btn btn-ghost btn-block btn-sm" type="button" style="margin-top:4px;color:var(--red-500)">Cancel order</button>
+          <div class="alert alert-green" data-demo-msg style="display:none;margin-top:12px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><span>Order confirmed — buyer notified to pay advance (demo).</span></div>
+        </aside>
+      </form>
+    </div>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

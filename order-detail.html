@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order #HM-2041 — HeavyEquip</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="nav" id="topnav">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Order · Stage · Deliver</small></span></a>
+    <nav class="nav__links"><a href="index.html">Home</a><a href="catalog.html">Catalog</a><a href="dashboard.html">Dashboard</a><a href="admin/index.html">Admin</a></nav>
+    <span class="nav__spacer"></span>
+    <div class="nav__actions"><span class="avatar" style="background:var(--steel-600)">A</span></div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="crumb"><a href="dashboard.html">Dashboard</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg><span style="color:var(--ink-700)">Order #HM-2041</span></div>
+
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:14px;margin-bottom:26px">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><h1 style="font-size:26px;margin:0">320D Hydraulic Excavator</h1><span class="badge badge-blue">In Production</span></div>
+        <p class="muted" style="margin:6px 0 0">Order <span class="cell-id">#HM-2041</span> · Placed 8 May 2026 · Qty 1</p>
+      </div>
+      <div style="text-align:right"><div class="small muted">Estimated delivery</div><strong style="font-size:18px;color:var(--navy-900)">Mid-August 2026</strong><div class="small" style="color:var(--steel-600)">~7 weeks remaining</div></div>
+    </div>
+
+    <!-- progress timeline -->
+    <div class="card" style="margin-bottom:26px">
+      <div class="card__body">
+        <div class="timeline">
+          <div class="tl-step done"><div class="tl-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg></div><strong>Confirmed</strong><span>8 May</span></div>
+          <div class="tl-step done"><div class="tl-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg></div><strong>Advance paid</strong><span>12 May</span></div>
+          <div class="tl-step active"><div class="tl-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg></div><strong>In production</strong><span>Now</span></div>
+          <div class="tl-step"><div class="tl-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/></svg></div><strong>Ready for delivery</strong><span>~Aug</span></div>
+          <div class="tl-step"><div class="tl-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div><strong>Delivered</strong><span>—</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel-grid">
+      <!-- LEFT -->
+      <div>
+        <div class="card" style="margin-bottom:24px">
+          <div class="card__head"><h3>Payment schedule</h3><span class="badge badge-amber">1 of 3 paid</span></div>
+          <div class="card__body">
+            <div style="margin-bottom:18px"><div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:6px"><span class="muted">Paid ৳29,00,000 of ৳1,45,00,000</span><span style="font-weight:600">20%</span></div><div class="progress"><i style="width:20%"></i></div></div>
+
+            <div class="sched">
+              <div class="sched-row is-paid">
+                <div class="sched-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg></div>
+                <div class="sched-info"><strong>Advance / Booking (20%)</strong><span>To confirm order · Paid via bKash · 12 May 2026 · TXN 8GH4K2L9</span></div>
+                <div class="sched-amt"><strong>৳29,00,000</strong><span class="badge badge-green" style="margin-top:4px">Verified</span></div>
+              </div>
+              <div class="sched-row is-due">
+                <div class="sched-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+                <div class="sched-info"><strong>Milestone 1 (50%)</strong><span>Trigger: production complete · <strong style="color:var(--amber-600)">Due now</strong></span></div>
+                <div class="sched-amt"><strong>৳72,50,000</strong><a href="payment.html" class="btn btn-primary btn-sm" style="margin-top:6px">Pay now</a></div>
+              </div>
+              <div class="sched-row">
+                <div class="sched-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/></svg></div>
+                <div class="sched-info"><strong>Final balance (30%)</strong><span>Trigger: on delivery / handover · Locked</span></div>
+                <div class="sched-amt"><strong>৳43,50,000</strong><span class="badge badge-gray" style="margin-top:4px">Upcoming</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__head"><h3>Order activity</h3></div>
+          <div class="card__body">
+            <div class="kv"><span>21 Jun · Production update</span><strong style="font-weight:500;color:var(--ink-700)">Assembly 80% complete</strong></div>
+            <div class="kv"><span>12 May · Payment verified</span><strong style="font-weight:500;color:var(--ink-700)">Advance ৳29,00,000 confirmed</strong></div>
+            <div class="kv"><span>10 May · Status change</span><strong style="font-weight:500;color:var(--ink-700)">Moved to In Production</strong></div>
+            <div class="kv"><span>8 May · Order confirmed</span><strong style="font-weight:500;color:var(--ink-700)">Price &amp; lead time set by sales</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <aside>
+        <div class="card" style="margin-bottom:22px">
+          <div class="card__head"><h3>Order details</h3></div>
+          <div class="card__body">
+            <div class="kv"><span>Machine</span><strong>320D Excavator</strong></div>
+            <div class="kv"><span>Quantity</span><strong>1</strong></div>
+            <div class="kv"><span>Unit price</span><strong>৳1,45,00,000</strong></div>
+            <div class="kv"><span>Lead time</span><strong>10–12 weeks</strong></div>
+            <div class="kv total"><span>Total</span><strong>৳1,45,00,000</strong></div>
+          </div>
+        </div>
+        <div class="card" style="margin-bottom:22px">
+          <div class="card__head"><h3>Delivery</h3></div>
+          <div class="card__body small"><strong style="color:var(--navy-900)">Acme Industries Ltd — Plant 2</strong><p class="muted" style="margin:4px 0 0">Plot 14, Tongi Industrial Area, Gazipur<br>+880 1711-223344</p></div>
+        </div>
+        <a href="payment.html" class="btn btn-primary btn-block btn-lg">Pay milestone — ৳72,50,000</a>
+        <a href="#" class="btn btn-ghost btn-block" style="margin-top:8px">Download summary (PDF)</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer__bottom" style="border:none;padding-top:0"><span>© 2026 HeavyEquip. Mockup prepared by Innovative Skills LTD.</span></div></div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

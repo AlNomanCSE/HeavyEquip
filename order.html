@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Place order — HeavyEquip</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="nav" id="topnav">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Order · Stage · Deliver</small></span></a>
+    <nav class="nav__links"><a href="index.html">Home</a><a href="catalog.html">Catalog</a><a href="dashboard.html">Dashboard</a><a href="admin/index.html">Admin</a></nav>
+    <span class="nav__spacer"></span>
+    <div class="nav__actions"><span class="avatar" style="background:var(--steel-600)">A</span></div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="crumb"><a href="catalog.html">Catalog</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg><a href="product.html">CK6150 CNC Lathe</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg><span style="color:var(--ink-700)">Place order</span></div>
+    <h1 style="font-size:28px;margin-bottom:24px">Place your order</h1>
+
+    <form data-demo data-go="confirmation.html" class="panel-grid">
+      <!-- LEFT: form -->
+      <div>
+        <div class="card" style="margin-bottom:22px">
+          <div class="card__head"><h3>1 · Machine &amp; quantity</h3></div>
+          <div class="card__body">
+            <div style="display:flex;gap:16px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:var(--radius-sm);margin-bottom:18px">
+              <div class="product-card__media media-steel" style="width:96px;height:72px;border-radius:9px;flex-shrink:0"><svg viewBox="0 0 24 24" fill="none" stroke="#1d4e89" stroke-width="1.3"><rect x="3" y="7" width="18" height="11" rx="2"/></svg></div>
+              <div><strong style="color:var(--navy-900)">CK6150 CNC Lathe</strong><div class="small muted">CNC Machines · Haas · Lead time 8–10 weeks</div><div class="small" style="color:var(--steel-600);font-weight:600">Starting ৳50,00,000</div></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label>Quantity</label><input type="number" value="1" min="1"></div>
+              <div class="field"><label>Required by (optional)</label><input type="text" placeholder="e.g. Sept 2026"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:22px">
+          <div class="card__head"><h3>2 · Delivery address</h3></div>
+          <div class="card__body">
+            <div class="field"><label>Company / Site name</label><input type="text" value="Acme Industries Ltd — Plant 2"></div>
+            <div class="field"><label>Full address</label><textarea placeholder="Street, area, city…">Plot 14, Tongi Industrial Area, Gazipur</textarea></div>
+            <div class="field-row">
+              <div class="field"><label>City / District</label><input type="text" value="Gazipur"></div>
+              <div class="field"><label>Contact phone</label><input type="tel" value="+880 1711-223344"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__head"><h3>3 · Notes for sales team</h3></div>
+          <div class="card__body">
+            <div class="field"><label>Special requirements (optional)</label><textarea placeholder="Voltage, tooling, installation, custom configuration…"></textarea></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: summary -->
+      <aside>
+        <div class="card" style="position:sticky;top:90px">
+          <div class="card__head"><h3>Order summary</h3></div>
+          <div class="card__body">
+            <div class="kv"><span>CK6150 CNC Lathe × 1</span><strong>৳50,00,000</strong></div>
+            <div class="kv"><span>Estimated lead time</span><strong>8–10 weeks</strong></div>
+            <div class="kv total"><span>Estimated total</span><strong>৳50,00,000</strong></div>
+
+            <p class="small muted" style="margin:14px 0 6px"><strong>Staged payment (example 20/50/30)</strong></p>
+            <div class="sched" style="gap:8px">
+              <div class="sched-row" style="padding:10px 12px"><div class="sched-info"><strong style="font-size:13.5px">Advance now (20%)</strong></div><div class="sched-amt"><strong style="font-size:14px">৳10,00,000</strong></div></div>
+              <div class="sched-row" style="padding:10px 12px"><div class="sched-info"><strong style="font-size:13.5px">Milestone (50%)</strong></div><div class="sched-amt"><strong style="font-size:14px">৳25,00,000</strong></div></div>
+              <div class="sched-row" style="padding:10px 12px"><div class="sched-info"><strong style="font-size:13.5px">Final balance (30%)</strong></div><div class="sched-amt"><strong style="font-size:14px">৳15,00,000</strong></div></div>
+            </div>
+
+            <div class="alert alert-amber" style="margin:16px 0">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+              <span>Final price &amp; schedule are confirmed by admin during review. You pay nothing until the order is confirmed.</span>
+            </div>
+            <button class="btn btn-primary btn-block btn-lg" type="submit">Submit order request</button>
+            <p class="text-center small muted" style="margin:12px 0 0">Order will be created in <strong>Pending Review</strong>.</p>
+          </div>
+        </div>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer__bottom" style="border:none;padding-top:0"><span>© 2026 HeavyEquip. Mockup prepared by Innovative Skills LTD.</span></div></div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reports — HeavyEquip Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+<div class="admin-shell">
+  <aside class="side">
+    <a href="../index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Admin panel</small></span></a>
+    <div class="side__label">Overview</div>
+    <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Dashboard</a>
+    <div class="side__label">Manage</div>
+    <a href="products.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7 12 3 4 7v10l8 4 8-4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>Products</a>
+    <a href="order-review.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Order review</a>
+    <a href="payment-verification.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Payment verification <span class="badge badge-red" style="margin-left:auto">3</span></a>
+    <a href="order-status.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg>Order status</a>
+    <div class="side__label">Insights</div>
+    <a href="reports.html" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>Reports</a>
+    <div class="side__foot">
+      <a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>Back to website</a>
+      <div class="side__user"><span class="avatar">S</span><div><strong>Sales Admin</strong><span>Super Admin</span></div></div>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-mobilebar"><a href="../index.html" class="brand" style="color:#fff"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12"/></svg></span>HeavyEquip Admin</a></div>
+    <div class="admin-top"><h1>Reports</h1><span class="nav__spacer"></span>
+      <select style="width:auto"><option>Last 90 days</option><option>This month</option><option>This year</option></select>
+      <a href="#" class="btn btn-outline btn-sm">Export CSV</a>
+    </div>
+
+    <div class="admin-content">
+      <div class="stat-grid" style="margin-bottom:26px">
+        <div class="stat"><div class="stat__top"><div class="stat__icon ic-blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/></svg></div></div><h3>48</h3><p>Total orders</p></div>
+        <div class="stat"><div class="stat__top"><div class="stat__icon ic-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div></div><h3>৳7.3 Cr</h3><p>Total order value</p></div>
+        <div class="stat"><div class="stat__top"><div class="stat__icon ic-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div></div><h3>৳4.2 Cr</h3><p>Collected</p></div>
+        <div class="stat"><div class="stat__top"><div class="stat__icon ic-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div></div><h3>৳3.1 Cr</h3><p>Outstanding</p></div>
+      </div>
+
+      <div class="panel-grid">
+        <!-- collected vs outstanding chart -->
+        <div class="card">
+          <div class="card__head"><h3>Collected vs. outstanding</h3><span class="badge badge-blue">BDT · last 6 months</span></div>
+          <div class="card__body">
+            <!-- simple CSS bar chart -->
+            <div style="display:flex;align-items:flex-end;gap:18px;height:240px;padding:10px 4px;border-bottom:2px solid var(--line);">
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end"><div style="width:100%;display:flex;gap:5px;align-items:flex-end;height:100%"><span style="flex:1;background:var(--steel-500);height:55%;border-radius:5px 5px 0 0"></span><span style="flex:1;background:#f4d9a3;height:35%;border-radius:5px 5px 0 0"></span></div><span class="small muted">Jan</span></div>
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end"><div style="width:100%;display:flex;gap:5px;align-items:flex-end;height:100%"><span style="flex:1;background:var(--steel-500);height:68%;border-radius:5px 5px 0 0"></span><span style="flex:1;background:#f4d9a3;height:40%;border-radius:5px 5px 0 0"></span></div><span class="small muted">Feb</span></div>
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end"><div style="width:100%;display:flex;gap:5px;align-items:flex-end;height:100%"><span style="flex:1;background:var(--steel-500);height:60%;border-radius:5px 5px 0 0"></span><span style="flex:1;background:#f4d9a3;height:52%;border-radius:5px 5px 0 0"></span></div><span class="small muted">Mar</span></div>
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end"><div style="width:100%;display:flex;gap:5px;align-items:flex-end;height:100%"><span style="flex:1;background:var(--steel-500);height:80%;border-radius:5px 5px 0 0"></span><span style="flex:1;background:#f4d9a3;height:45%;border-radius:5px 5px 0 0"></span></div><span class="small muted">Apr</span></div>
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end"><div style="width:100%;display:flex;gap:5px;align-items:flex-end;height:100%"><span style="flex:1;background:var(--steel-500);height:72%;border-radius:5px 5px 0 0"></span><span style="flex:1;background:#f4d9a3;height:62%;border-radius:5px 5px 0 0"></span></div><span class="small muted">May</span></div>
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end"><div style="width:100%;display:flex;gap:5px;align-items:flex-end;height:100%"><span style="flex:1;background:var(--steel-500);height:92%;border-radius:5px 5px 0 0"></span><span style="flex:1;background:#f4d9a3;height:58%;border-radius:5px 5px 0 0"></span></div><span class="small muted">Jun</span></div>
+            </div>
+            <div style="display:flex;gap:20px;margin-top:14px;font-size:13px"><span style="display:flex;align-items:center;gap:7px"><i style="width:12px;height:12px;border-radius:3px;background:var(--steel-500)"></i> Collected</span><span style="display:flex;align-items:center;gap:7px"><i style="width:12px;height:12px;border-radius:3px;background:#f4d9a3"></i> Outstanding</span></div>
+          </div>
+        </div>
+
+        <!-- by status -->
+        <aside class="card">
+          <div class="card__head"><h3>Orders by status</h3></div>
+          <div class="card__body">
+            <div class="kv"><span>Pending Review</span><strong>6</strong></div>
+            <div class="kv"><span>Awaiting Advance</span><strong>5</strong></div>
+            <div class="kv"><span>In Production / Transit</span><strong>19</strong></div>
+            <div class="kv"><span>Ready for Delivery</span><strong>7</strong></div>
+            <div class="kv"><span>Delivered</span><strong>0</strong></div>
+            <div class="kv"><span>Completed</span><strong>11</strong></div>
+            <div class="kv total"><span>Total</span><strong>48</strong></div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="card" style="margin-top:24px">
+        <div class="card__head"><h3>Orders by value</h3><a href="#" class="btn btn-outline btn-sm">Export</a></div>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Order</th><th>Buyer</th><th>Machine</th><th>Status</th><th>Total value</th><th>Collected</th><th>Outstanding</th></tr></thead>
+            <tbody>
+              <tr><td class="cell-id">#HM-2041</td><td>Acme Industries</td><td>320D Excavator</td><td><span class="badge badge-blue">In Production</span></td><td class="cell-strong">৳1,45,00,000</td><td>৳29,00,000</td><td style="color:var(--amber-600)">৳1,16,00,000</td></tr>
+              <tr><td class="cell-id">#HM-2030</td><td>Bengal Steel</td><td>Tower Crane</td><td><span class="badge badge-purple">Ready</span></td><td class="cell-strong">৳1,90,00,000</td><td>৳1,74,20,000</td><td style="color:var(--amber-600)">৳15,80,000</td></tr>
+              <tr><td class="cell-id">#HM-2025</td><td>Delta Construction</td><td>CR 95 Pump</td><td><span class="badge badge-purple">Ready</span></td><td class="cell-strong">৳18,50,000</td><td>৳12,95,000</td><td style="color:var(--amber-600)">৳5,55,000</td></tr>
+              <tr><td class="cell-id">#HM-1998</td><td>Acme Industries</td><td>250 kVA Generator</td><td><span class="badge badge-green">Completed</span></td><td class="cell-strong">৳42,00,000</td><td>৳42,00,000</td><td>৳0</td></tr>
+              <tr><td class="cell-id">#HM-2039</td><td>Acme Industries</td><td>CK6150 CNC Lathe</td><td><span class="badge badge-amber">Awaiting Advance</span></td><td class="cell-strong">৳50,00,000</td><td>৳0</td><td style="color:var(--amber-600)">৳50,00,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

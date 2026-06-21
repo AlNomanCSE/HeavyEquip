@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — HeavyEquip</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="nav" id="topnav">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand"><span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V9l5-3 5 3v12M9 21v-4h2v4"/><circle cx="18" cy="17" r="3"/></svg></span><span>HeavyEquip<small>Order · Stage · Deliver</small></span></a>
+    <nav class="nav__links"><a href="index.html">Home</a><a href="catalog.html">Catalog</a><a href="index.html#how">How it works</a><a href="dashboard.html">Dashboard</a><a href="admin/index.html">Admin</a></nav>
+    <span class="nav__spacer"></span>
+    <div class="nav__actions"><a href="register.html" class="btn btn-primary btn-sm">Get started</a>
+    <button class="nav__toggle" data-nav-toggle aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
+  </div>
+</header>
+
+<section class="section bg-soft">
+  <div class="container">
+    <div class="auth-wrap">
+      <div class="text-center" style="margin-bottom:24px"><h1 style="font-size:28px;margin-bottom:6px">Welcome back</h1><p class="muted">Log in to place orders and track your payment schedule.</p></div>
+      <div class="auth-card">
+        <div class="auth-tabs"><a href="login.html" class="active">Log in</a><a href="register.html">Register</a></div>
+        <form data-demo data-go="dashboard.html">
+          <div class="field"><label>Email address</label><input type="email" placeholder="you@company.com" value="buyer@acme-industries.com" required></div>
+          <div class="field"><label>Password</label><input type="password" placeholder="••••••••" value="demopass" required></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-size:14px">
+            <label style="display:flex;align-items:center;gap:8px;color:var(--ink-700)"><input type="checkbox" checked style="width:16px;height:16px;accent-color:var(--steel-600)"> Remember me</label>
+            <a href="#">Forgot password?</a>
+          </div>
+          <button class="btn btn-primary btn-block btn-lg" type="submit">Log in</button>
+        </form>
+        <div class="divider">New to HeavyEquip?</div>
+        <a href="register.html" class="btn btn-outline btn-block">Create a buyer account</a>
+      </div>
+      <p class="text-center small muted" style="margin-top:18px">Demo: any credentials work — you’ll be taken to the buyer dashboard.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container"><div class="footer__bottom" style="border:none;padding-top:0"><span>© 2026 HeavyEquip. Mockup prepared by Innovative Skills LTD.</span></div></div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
